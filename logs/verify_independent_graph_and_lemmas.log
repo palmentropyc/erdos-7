@@ -1,0 +1,30 @@
+=== Program 2: Independent Collision Graph, Exhaustive Minimizer & Exact Lemma Audits ===
+
+[Part 1: Pairwise integer-congruence collision audits up to N > 10^11]
+  PASS collision audit (Thm A p=3 bs=[2, 2, 2] N=444675): 53 divisors, exact 4 non-coprime intersections
+  PASS collision audit (Thm A p=5 bs=[2, 1, 1, 2, 2] N=3655166515): 215 divisors, exact 4 non-coprime intersections
+  PASS collision audit (Thm A p=7 bs=[1, 1, 1, 1, 1, 1, 1] N=6685349671): 255 divisors, exact 1 non-coprime intersections
+  PASS collision audit (Thm A p=7 bs=[1, 1, 1, 1, 1, 2, 2] N=6010129354229): 575 divisors, exact 4 non-coprime intersections
+  PASS collision audit (Thm B p=5 a=3 bs=[2, 2, 2, 2] N=36197286125): 323 divisors, exact 4 non-coprime intersections
+  PASS collision audit (Thm B p=7 a=2 bs=[1, 1, 1, 1, 1, 1] N=1509595087): 191 divisors, exact 1 non-coprime intersections
+  PASS collision audit (Thm B p=7 a=3 bs=[2, 1, 1, 1, 2, 2] N=77531294073233): 863 divisors, exact 4 non-coprime intersections
+
+[Part 2: From-scratch exhaustive branch-and-bound minimizer]
+  PASS positive control (exclusive): u(225) = 71 == Bell(225) (3 nodes, 0.000s)
+  PASS positive control (exclusive): u(441) = 173 == Bell(441) (30 nodes, 0.000s)
+  PASS exhaustive Thm A: u(1155) = 300 == formula (3260 nodes, 0.033s)
+  PASS exhaustive Thm A: u(1365) = 370 == formula (3993 nodes, 0.049s)
+  PASS exhaustive Thm A: u(1785) = 510 == formula (5523 nodes, 0.102s)
+  PASS exhaustive Thm A: u(1995) = 580 == formula (6183 nodes, 0.134s)
+  PASS sharpness negative control (p=3 < 5): exact u(945)=191 != Thm-B formula 188 (depth-2 excess +12 vs +9; 371 nodes, 0.002s)
+  PASS minimizer sensitivity control: restricted u(1155)=318 > optimal 300 (748594 nodes, 5.598s)
+
+[Part 3: Exact rational audits of all analytic lemmas]
+  PASS Lemma (p=3 positivity): min Z over all 128 corners = 17/120 > 0
+  PASS Lemma (p=5 BFPS): all 5 exact rational inequalities strict; P5=2.046403, P5_4=1.908562 < 2
+  PASS Lemma (p >= 7 BFPS telescoping): verified mod-6 bound & prod < 2 for all 23 primes 7 <= p <= 101
+  PASS Lemma (Stopped Shearer Excess): all adversarial multisets (3 with Z<0) satisfy delta >= E(B) >= 0; non-positivity control verified (Z_bad=-1/5 < 0 flips Z monotonicity)
+  PASS Lemma (Bell swap identity & Theorem B §6.1 margins)
+  PASS Corollaries 1 & 2: sharp p=3 inf = 3/16, e^(21/20) <= 2.857652 < 3, all Theorem A densities > 3/16 and Theorem B densities > 1/6
+
+ALL PROGRAM 2 CHECKS PASSED in 5.98s.

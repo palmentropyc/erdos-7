@@ -1,0 +1,33 @@
+=== Program 1: Literal CRT Bitset Verification ===
+
+[Theorem A: literal mod-N CRT scan]
+  PASS A: p=3, qs=[5, 7, 11], bs=[1, 1, 1], N=    1155 | u=    300 (Bell=    296, +ex=    4) | u/N=0.259740
+  PASS A: p=3, qs=[5, 7, 13], bs=[1, 1, 1], N=    1365 | u=    370 (Bell=    366, +ex=    4) | u/N=0.271062
+  PASS A: p=3, qs=[5, 7, 11], bs=[2, 1, 1], N=    5775 | u=   1290 (Bell=   1271, +ex=   19) | u/N=0.223377
+  PASS A: p=3, qs=[5, 7, 11], bs=[1, 2, 1], N=    8085 | u=   1959 (Bell=   1927, +ex=   32) | u/N=0.242301
+  PASS A: p=3, qs=[5, 7, 11], bs=[1, 1, 2], N=   12705 | u=   3215 (Bell=   3167, +ex=   48) | u/N=0.253050
+  PASS A: p=3, qs=[5, 7, 11], bs=[3, 1, 1], N=   28875 | u=   6240 (Bell=   6146, +ex=   94) | u/N=0.216104
+  PASS A: p=3, qs=[5, 7, 11], bs=[2, 2, 1], N=   40425 | u=   8339 (Bell=   8187, +ex=  152) | u/N=0.206283
+  PASS A: p=3, qs=[5, 7, 11], bs=[2, 2, 2], N=  444675 | u=  88892 (Bell=  87068, +ex= 1824) | u/N=0.199903
+  PASS A: p=3, qs=[7, 11, 13], bs=[2, 1, 1], N=   21021 | u=   7368 (Bell=   7327, +ex=   41) | u/N=0.350507
+  PASS A: p=5, qs=[7, 11, 13, 17, 19], bs=[1, 1, 1, 1, 1], N= 1616615 | u= 644430 (Bell= 643739, +ex=  691) | u/N=0.398629
+
+[Theorem B: literal mod-N CRT scan]
+  PASS B: p=5, a=2, qs=[7, 11, 13, 17], bs=[1, 1, 1, 1], N=  425425 | u= 172947 (Bell= 172652, +ex=  295) | u/N=0.406528
+  PASS B: p=5, a=3, qs=[7, 11, 13, 17], bs=[1, 1, 1, 1], N= 2127125 | u= 848602 (Bell= 847127, +ex= 1475) | u/N=0.398943
+  PASS B: p=5, a=2, qs=[7, 11, 13, 17], bs=[2, 1, 1, 1], N= 2977975 | u=1154389 (Bell=1152379, +ex= 2010) | u/N=0.387642
+  PASS B: p=5, a=2, qs=[7, 11, 13, 17], bs=[1, 2, 1, 1], N= 4679675 | u=1867453 (Bell=1864243, +ex= 3210) | u/N=0.399056
+  PASS B: p=5, a=2, qs=[7, 11, 13, 17], bs=[1, 1, 2, 1], N= 5530525 | u=2219277 (Bell=2215147, +ex= 4130) | u/N=0.401278
+  PASS B: p=5, a=2, qs=[7, 11, 13, 17], bs=[1, 1, 1, 2], N= 7232225 | u=2918209 (Bell=2912899, +ex= 5310) | u/N=0.403501
+  PASS B: p=5, a=2, qs=[7, 11, 13, 19], bs=[1, 1, 1, 1], N=  475475 | u= 195869 (Bell= 195574, +ex=  295) | u/N=0.411944
+
+[Positive control: exclusive family 5^2 * 7 * 11 * 13]
+  PASS positive control: N=25025, direct=11461 == Bell(N)=11461 (excess 0)
+
+[Negative control 1: tampering bonus digit on {3, 7, 11} in 3*5*7*11]
+  PASS negative control 1 (rejected as expected): tampered u(1155)=304 > optimal 300
+
+[Negative control 2: wrong shared prime pair (11, 19) in 5*7*11*13*17*19]
+  PASS negative control 2 (rejected as expected): swapped pair (11,19) gives 644856 == Bell + Bell(7*13*17) > optimal 644430
+
+ALL PROGRAM 1 CHECKS PASSED in 0.05s.
