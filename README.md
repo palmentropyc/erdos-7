@@ -12,8 +12,8 @@ The unrestricted Erdős–Selfridge odd covering conjecture (Erdős Problem #7) 
 - `PROOF.md`: complete self-contained mathematical proof.
 - `body.md`: concise submission summary.
 - `verify_constructions_crt.py` and `verify_independent_graph_and_lemmas.py`: two independent pure-Python 3 verification suites with positive and negative controls.
-- Run `sh run_all.sh` (requires only standard-library `python3`; finishes in under 10 seconds and writes logs to `logs/`).
+- Run `sh run_all.sh` (requires only standard-library `python3`; takes about 10 seconds on a laptop, longer on a busy machine, and writes logs to `logs/`).
 
 ## Use of AI
 
-This note, its proofs, and its verification scripts were written by Google Gemini in Antigravity at Daniel Seijo's request. Every computational check and exact rational audit was run and verified with the included Python scripts (`sh run_all.sh`), and the work has not been reviewed by a human mathematician.
+This note, its proofs, and its verification scripts were written by Google Gemini in Antigravity at Daniel Seijo's request. Every computational check and exact rational audit was run and verified with the included Python scripts (`sh run_all.sh`), and the work has not been reviewed by a human mathematician. Corrections requested by the Erdős Problem a Day review were made on 30 December 2026 with Claude Opus 5.6.

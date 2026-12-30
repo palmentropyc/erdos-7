@@ -205,7 +205,7 @@ For each fixed $j \in [p]$, every variable $y_{t, j}$ appears to degree at most 
   $$\beta([p] \setminus \{p\}) \ge \frac{q_{p-1} - p}{q_{p-1}}\,\beta([p] \setminus \{p - 1, p\}).$$
   Since $q_{p-1} \ge p + 3$ (for $p = 3$, $q_2 \ge 7 \ge 6$; for $p \ge 5$, (7) gives $q_{p-1} \ge 4p - 4 \ge p + 11$), we have $(q_{p-1} - p)(q_{p-1} - 1) - q_{p-1} = q_{p-1}(q_{p-1} - p - 2) + p > 0$, hence $(q_{p-1} - p)/q_{p-1} > 1/(q_{p-1} - 1) > X_{p-1}$. Therefore $\Phi(y^*) > X_{p-1} X_p\,\beta([p] \setminus \{p - 1, p\})$.
 
-- **Case 2: $t(j) \in \{1, \dots, p - 1\}$ for all $j \in [p]$.** By the pigeonhole principle, two distinct primes $i < j$ share a slice $t^* \in \{1, \dots, p - 1\}$. By Lemma 4.4(1), keeping only $\{q_i^e, q_j^f\}$ inside $\mathcal{B}_{t^*}^*$ and dropping all other slices gives
+- **Case 2: $t(j) \in \{1, \dots, p - 1\}$ for all $j \in [p]$.** By the pigeonhole principle, two distinct primes $i < j$ share a slice $t^* \in \{1, \dots, p - 1\}$. By Lemma 4.4(1), keeping only the powers of $q_i$ and $q_j$, that is all of $\{q_i^e : 1 \le e \le b_i\} \cup \{q_j^f : 1 \le f \le b_j\}$, inside $\mathcal{B}_{t^*}^*$ and dropping all other slices gives
   $$\Phi(y^*) \ge E(\mathcal{B}_{t^*}^*) \ge X_i X_j\,\beta([p] \setminus \{i, j\}).$$
   Repeatedly applying Lemma 4.5(1)–(2) (swapping $j$ up to $p$ first if $j < p$, then swapping $i$ up to $p - 1$ if $i < p - 1$, using positivity of $\beta$ from Lemma 4.3(1)) gives
   $$X_i X_j\,\beta([p] \setminus \{i, j\}) \ge X_{p-1} X_p\,\beta([p] \setminus \{p - 1, p\}).$$

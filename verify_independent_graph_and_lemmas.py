@@ -279,7 +279,7 @@ def run_collision_audits():
 # PART 2: Exact Exhaustive Branch-and-Bound Minimizer (zero formulas used!)
 # ==============================================================================
 
-def exact_min_uncovered(N, time_limit=10.0, force_same_mod3=False):
+def exact_min_uncovered(N, time_limit=180.0, force_same_mod3=False):
     """Exact exhaustive branch-and-bound minimizer over unit bitmasks mod N.
     Uses only exact group symmetries: additive shift (prime classes -> 0 mod p)
     and independent multiplicative unit scaling mod p^e || N on the first composite

@@ -12,12 +12,12 @@
 [Part 2: From-scratch exhaustive branch-and-bound minimizer]
   PASS positive control (exclusive): u(225) = 71 == Bell(225) (3 nodes, 0.000s)
   PASS positive control (exclusive): u(441) = 173 == Bell(441) (30 nodes, 0.000s)
-  PASS exhaustive Thm A: u(1155) = 300 == formula (3260 nodes, 0.033s)
-  PASS exhaustive Thm A: u(1365) = 370 == formula (3993 nodes, 0.049s)
-  PASS exhaustive Thm A: u(1785) = 510 == formula (5523 nodes, 0.102s)
-  PASS exhaustive Thm A: u(1995) = 580 == formula (6183 nodes, 0.134s)
+  PASS exhaustive Thm A: u(1155) = 300 == formula (3260 nodes, 0.035s)
+  PASS exhaustive Thm A: u(1365) = 370 == formula (3993 nodes, 0.054s)
+  PASS exhaustive Thm A: u(1785) = 510 == formula (5523 nodes, 0.110s)
+  PASS exhaustive Thm A: u(1995) = 580 == formula (6183 nodes, 0.141s)
   PASS sharpness negative control (p=3 < 5): exact u(945)=191 != Thm-B formula 188 (depth-2 excess +12 vs +9; 371 nodes, 0.002s)
-  PASS minimizer sensitivity control: restricted u(1155)=318 > optimal 300 (748594 nodes, 5.598s)
+  PASS minimizer sensitivity control: restricted u(1155)=318 > optimal 300 (748594 nodes, 6.081s)
 
 [Part 3: Exact rational audits of all analytic lemmas]
   PASS Lemma (p=3 positivity): min Z over all 128 corners = 17/120 > 0
@@ -27,4 +27,4 @@
   PASS Lemma (Bell swap identity & Theorem B §6.1 margins)
   PASS Corollaries 1 & 2: sharp p=3 inf = 3/16, e^(21/20) <= 2.857652 < 3, all Theorem A densities > 3/16 and Theorem B densities > 1/6
 
-ALL PROGRAM 2 CHECKS PASSED in 5.98s.
+ALL PROGRAM 2 CHECKS PASSED in 6.49s.
